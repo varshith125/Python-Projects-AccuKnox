@@ -1,0 +1,14 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# Test cache
+.pytest_cache/
+
+# Generated database (created when the app runs; keep books.db for demonstration)
+data/*.db
+!data/books.db

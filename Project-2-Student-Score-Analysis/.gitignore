@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# Test cache
+.pytest_cache/
+
+# Note: output/student_scores.png is intentionally committed so the chart
+# can be viewed in README.md without running the project.
